@@ -64,6 +64,24 @@ body{
                       }
                       </style>
                       </head>
+
+                      <script>
+                      const CINECRAFT_API =
+                        "https://aged-sound-53d6.alkihle82.workers.dev/";
+
+                        async function testCinecraftServer() {
+                          try {
+                              const response = await fetch(CINECRAFT_API);
+                                  const data = await response.json();
+                                      console.log("CINECRAFT SERVER:", data);
+                                          return data.status === "online";
+                                            } catch (error) {
+                                                console.error("Server connection failed:", error);
+                                                    return false;
+                                                      }
+                                                      }
+                                                      </script>
+                                                      
                       <body>
 
                       <header>
