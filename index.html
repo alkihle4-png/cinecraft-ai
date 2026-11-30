@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CINECRAFT AI | استوديو السينما</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#0b0c0f;color:#f5f1e8;
+  font-family:Arial,sans-serif;
+  }
+  header{
+   padding:22px 18px;border-bottom:1px solid #292721;
+    display:flex;justify-content:space-between;align-items:center;
+    }
+    .logo{font-size:23px;font-weight:bold;color:#d7b56d;letter-spacing:1px}
+    .tag{font-size:11px;color:#aaa;margin-top:6px}
+    main{max-width:850px;margin:auto;padding:25px 17px}
+    h1{font-size:27px;line-height:1.5;margin:12px 0}
+    .gold{color:#d7b56d}
+    .subtitle{color:#aaa;line-height:1.9;font-size:14px}
+    .section-title{font-size:18px;margin:30px 0 15px}
+    .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .card{
+     background:#15171c;border:1px solid #303039;
+      border-radius:14px;padding:19px 14px;
+       min-height:125px;cursor:pointer;
+       }
+       .card:active{border-color:#d7b56d}
+       .card .symbol{font-size:27px;margin-bottom:12px}
+       .card h3{font-size:15px;margin:0 0 9px}
+       .card p{font-size:12px;color:#aaa;line-height:1.7;margin:0}
+       .panel{
+        background:#15171c;border:1px solid #303039;
+         border-radius:14px;padding:18px;margin-top:14px;
+         }
+         label{display:block;color:#d7b56d;font-size:13px;margin:16px 0 9px}
+         input,textarea,select{
+          width:100%;padding:13px;background:#0c0d11;
+           color:white;border:1px solid #393943;
+            border-radius:9px;font-size:14px;
+            }
+            textarea{min-height:100px;resize:vertical}
+            button{
+             background:#d7b56d;color:#17130c;border:0;
+              border-radius:9px;padding:14px 18px;
+               font-weight:bold;font-size:14px;cursor:pointer;
+                width:100%;margin-top:15px;
+                }
+                button.secondary{background:#282a31;color:#eee}
+                .preview{
+                 display:none;width:100%;max-height:260px;
+                  object-fit:contain;margin-top:15px;border-radius:10px;
+                  }
+                  footer{
+                   text-align:center;padding:30px 12px;color:#777;
+                    font-size:11px;border-top:1px solid #292721;
+                     margin-top:35px;
+                     }
+                     @media(max-width:380px){
+                      h1{font-size:23px}.cards{gap:8px}.card{padding:13px}
+                      }
+                      </style>
+                      </head>
+                      <body>
+
+                      <header>
+                       <div>
+                         <div class="logo">CINECRAFT AI</div>
+                           <div class="tag">YOUR PERSONAL AI FILM STUDIO</div>
+                            </div>
+                             <div style="font-size:25px">🎬</div>
+                             </header>
+
+                             <main>
+                              <div class="gold">مرحباً بك في عالم السينما</div>
+                               <h1>اصنع أفلامك من <span class="gold">خيالك</span></h1>
+                                <p class="subtitle">
+                                  حوّل أفكارك وصورك إلى مشاهد سينمائية،
+                                    وابدأ رحلتك في صناعة الأفلام بالذكاء الاصطناعي.
+                                     </p>
+
+                                      <h2 class="section-title">استوديو صناعة المشاهد</h2>
+
+                                       <div class="cards">
+                                         <div class="card" onclick="showSection('imageSection')">
+                                            <div class="symbol">🖼️</div>
+                                               <h3>صورة إلى فيديو</h3>
+                                                  <p>حوّل صورك إلى مشاهد متحركة.</p>
+                                                    </div>
+                                                      <div class="card" onclick="showSection('textSection')">
+                                                         <div class="symbol">🎥</div>
+                                                            <h3>نص إلى فيديو</h3>
+                                                               <p>حوّل وصفك إلى فكرة مشهد سينمائي.</p>
+                                                                 </div>
+                                                                   <div class="card" onclick="alert('سيتم تطوير استوديو الشخصيات لاحقاً')">
+                                                                      <div class="symbol">🧑‍🎤</div>
+                                                                         <h3>استوديو الشخصيات</h3>
+                                                                            <p>أنشئ شخصيات أفلامك.</p>
+                                                                              </div>
+                                                                                <div class="card" onclick="alert('سيتم تطوير إدارة المشاريع لاحقاً')">
+                                                                                   <div class="symbol">🎞️</div>
+                                                                                      <h3>مشاريعي</h3>
+                                                                                         <p>إدارة مشاهدك وأفلامك.</p>
+                                                                                           </div>
+                                                                                            </div>
+
+                                                                                             <section id="imageSection" class="panel">
+                                                                                               <h2 class="section-title">🖼️ تحويل صورة إلى مشهد</h2>
+                                                                                                 <label>اختر صورة من هاتفك</label>
+                                                                                                   <input type="file" id="imageInput" accept="image/*">
+                                                                                                     <img id="imagePreview" class="preview">
+                                                                                                       <label>وصف حركة المشهد</label>
+                                                                                                         <textarea placeholder="مثال: الكاميرا تقترب ببطء من الشخصية، والرياح تحرك شعرها..."></textarea>
+                                                                                                           <label>حركة الكاميرا</label>
+                                                                                                             <select>
+                                                                                                                <option>اقتراب سينمائي Dolly In</option>
+                                                                                                                   <option>ابتعاد سينمائي Dolly Out</option>
+                                                                                                                      <option>حركة جانبية Tracking</option>
+                                                                                                                         <option>دوران حول الشخصية Orbit</option>
+                                                                                                                            <option>حركة بطيئة Slow Motion</option>
+                                                                                                                              </select>
+                                                                                                                                <button onclick="alert('واجهة التوليد جاهزة، سنربط محرك الفيديو في المرحلة القادمة.')">إنشاء المشهد</button>
+                                                                                                                                 </section>
+
+                                                                                                                                  <section id="textSection" class="panel">
+                                                                                                                                    <h2 class="section-title">🎥 إنشاء مشهد من النص</h2>
+                                                                                                                                      <label>اكتب وصف المشهد السينمائي</label>
+                                                                                                                                        <textarea placeholder="صف المشهد الذي تتخيله بالتفصيل..."></textarea>
+                                                                                                                                          <label>النمط السينمائي</label>
+                                                                                                                                            <select>
+                                                                                                                                               <option>واقعي سينمائي</option>
+                                                                                                                                                  <option>خيال علمي</option>
+                                                                                                                                                     <option>فانتازيا</option>
+                                                                                                                                                        <option>رعب وتشويق</option>
+                                                                                                                                                           <option>دراما تاريخية</option>
+                                                                                                                                                             </select>
+                                                                                                                                                               <button onclick="alert('سنربط محرك إنشاء الفيديو لاحقاً.')">إنشاء المشهد</button>
+                                                                                                                                                                </section>
+                                                                                                                                                                </main>
+
+                                                                                                                                                                <footer>
+                                                                                                                                                                 CINECRAFT AI © 2026
+                                                                                                                                                                  <p>اصنع عالماً لا حدود لخيالك فيه</p>
+                                                                                                                                                                  </footer>
+
+                                                                                                                                                                  <script>
+                                                                                                                                                                  function showSection(id){
+                                                                                                                                                                   document.getElementById(id).scrollIntoView({behavior:"smooth"});
+                                                                                                                                                                   }
+                                                                                                                                                                   document.getElementById("imageInput").addEventListener("change",function(e){
+                                                                                                                                                                    const file=e.target.files[0];
+                                                                                                                                                                     if(!file)return;
+                                                                                                                                                                      const preview=document.getElementById("imagePreview");
+                                                                                                                                                                       preview.src=URL.createObjectURL(file);
+                                                                                                                                                                        preview.style.display="block";
+                                                                                                                                                                        });
+                                                                                                                                                                        </script>
+
+                                                                                                                                                                        </body>
+                                                                                                                                                                        </html>
+                                                                                                                                                                        
